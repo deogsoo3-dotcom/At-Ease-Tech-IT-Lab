@@ -10,6 +10,7 @@ HOW TO USE THIS TEMPLATE
 A home lab where I built and support the IT setup of a fictional 10-person company, **At Ease Tech**, then worked through real help desk tickets against it.
 
 [One or two sentences in your own words: why you built this and what you wanted to learn. Example: "I built this to get hands-on experience with the Microsoft tools Auckland service desks use every day, alongside my customer service role at Auckland One Rail."]
+I built this home lab to learn the step by step work a helpdesk or IT support would go through, for my future aspiration in the IT industry.
 
 **Video walkthrough:** [link — add in Phase 4]
 
