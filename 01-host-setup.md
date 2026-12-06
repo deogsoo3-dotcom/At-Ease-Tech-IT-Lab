@@ -26,4 +26,5 @@ Get my PC ready to run several virtual machines at full speed.
 - [anything else you checked]
 
 ## Screenshots
-![Virtualization enabled in Task Manager](images/01-virtualization.png)
+![Virtualization enabled in Task Manager](<img width="1246" height="728" alt="01-virtualization png" src="https://github.com/user-attachments/assets/12a7b81a-dd36-4de3-98ed-8052bb19ed6e" />
+)
